@@ -25,9 +25,19 @@ GMAIL_APP_PASSWORD=
 NEWSLETTER_TO=
 ```
 
-`GMAIL_APP_PASSWORD` je Google app password (traži verifikaciju u dva koraka). Fajl `.env` se ne šalje na GitHub.
+Fajl `.env` se ne šalje na GitHub.
 
-3. Po želji poveži Canva konektor u Claude aplikaciji.
+### Gde se dobijaju ključevi
+
+| Polje | Kako | Link |
+|---|---|---|
+| `TAVILY_API_KEY` | napravi nalog i kopiraj ključ (besplatno 1.000 kredita mesečno) | [app.tavily.com](https://app.tavily.com) |
+| `KIE_API_KEY` | napravi nalog i napravi ključ (slike se plaćaju kreditima) | [kie.ai/api-key](https://kie.ai/api-key) |
+| `GMAIL_APP_PASSWORD` | prvo uključi [verifikaciju u dva koraka](https://myaccount.google.com/signinoptions/two-step-verification), pa napravi app password | [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords) |
+| `GMAIL_ADDRESS` | tvoja Gmail adresa sa koje se šalje | |
+| `NEWSLETTER_TO` | adresa na koju stiže newsletter | |
+
+3. Po želji poveži [Canva konektor](https://claude.com/connectors/canva) u Claude aplikaciji.
 
 ## Upotreba
 
